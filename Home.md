@@ -8,6 +8,7 @@
 이제 프로젝트를를 만들어주고 truffle init 을 해주면 필요한것들을 다운받아준다.
 (다운받아져야할 것들 truffle compile/migrate/test)
 
+
 이제 이 프로젝트를 편집기 사용하여 구조확인 (ATOM, visual studio code .. 등등 )
 
 시작하기전!!
@@ -28,9 +29,19 @@ migrations에 만든 js파일에는 기존 migrations에 있던 내용을 복붙
 (한번에 되면 너무 좋지만 혹시 에러가 떴을 경우 구글링을 통해 해결해보기..)
 가장 많이 나오는 오류가 ( 1. networks 안에 꼬리표 확인 / 2. contract 이름 확인 )
 1. network 확인
+const Demo = artifacts.require("./Demo");
+
+module.exports = function (deployer) {
+  deployer.deploy(Demo);
+};
 
 
 2. 가져올 contract 가 맞는지 확인
+const Demo = artifacts.require("./Demo");
+
+module.exports = function (deployer) {
+  deployer.deploy(Demo);
+};
 
 
 SmartContract 생성 및 배포 함수 테스트!
