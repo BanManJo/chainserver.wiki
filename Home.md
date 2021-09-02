@@ -100,4 +100,5 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
 
 3. 함수테스트
    (remix.ethereum.org)
+![KakaoTalk_20210902_104349522](https://user-images.githubusercontent.com/85269880/131768024-f36dd811-8a89-48ce-9b05-842973bbb059.png)
 
