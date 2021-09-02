@@ -35,6 +35,9 @@ truffle 이용한 solidty개발 시작
 
       development: { host: "127.0.0.1", // Localhost (default: none) port: 7545,  network_id: "*",  },
 
+![KakaoTalk_20210902_103105355](https://user-images.githubusercontent.com/85269880/131767142-e2506b86-5588-46e7-8b45-65b65809f4e8.png)
+
+
   (6)가네쉬 연결
   granche-cli -> https://truffleframework.com/ganache
   가네쉬를 켜주고 포트번호를 확인후 맞춰준다 가네쉬 포트번호는 127.0.0.1 7545 이다. truffle-config.js 소스코에서 맞춤
