@@ -69,6 +69,9 @@ truffle 이용한 solidty개발 시작
 2.배포 (코드작성)
 migrations 폴더에 2_deploy_demo.js 파일을 생성 
 
+![KakaoTalk_20210902_103105136](https://user-images.githubusercontent.com/85269880/131767234-a20a9629-3496-4ffb-b777-2136b87ce612.png)
+
+
  const DemoToken = artifacts.require("./Demo");
  module.exports = function(deployer){ deployer.deploy(DemoToken); };
 
