@@ -46,6 +46,8 @@ truffle 이용한 solidty개발 시작
   가네쉬를 켜주고 포트번호를 확인후 맞춰준다 가네쉬 포트번호는 127.0.0.1 7545 이다. truffle-config.js 소스코에서 맞춤
 
   (7)스마트컨트랙트 작성
+![KakaoTalk_20210902_103105027](https://user-images.githubusercontent.com/85269880/131767295-821b8e87-d607-4980-9c66-a78528dd457f.png)
+
      Demo.sol 파일에 작성 
      contract Demo {  // contract 이름을 Demo로 지정 - 파일명과 같게해주자
   string public constant name = "DEMO token"; 
