@@ -105,3 +105,4 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
 
 ![KakaoTalk_20210902_104349637](https://user-images.githubusercontent.com/85269880/131768085-ea4a158e-b12d-4f00-a303-282140cd2561.png)
 
+![KakaoTalk_20210902_104349760](https://user-images.githubusercontent.com/85269880/131768119-87d32d69-d7dd-450b-9501-14a6fd120f10.png)
