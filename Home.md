@@ -1,3 +1,38 @@
+** 솔리디티 개발 환경 구축!! **
+
+구글 검색창에 node.js 검색후 LTS 또는 current 다운로드 ~
+다운로드 하면 npm을 사용 할 수 있는것이다.
+
+또 구글창에 truffle eth 를 검색 해보면 설치 명령어인 npm install -g truffle 이란 명령어를 알 수 있다.
+
+이제 프로젝트를를 만들어주고 truffle init 을 해주면 필요한것들을 다운받아준다.
+(다운받아져야할 것들 truffle compile/migrate/test)
+
+이제 이 프로젝트를 편집기 사용하여 구조확인 (ATOM, visual studio code .. 등등 )
+
+시작하기전!!
+솔리디티 사용하기위해서 플러그인에서 intellij-solidity 다운로드하면 좋다.
+(*구문 강조 기능, 컴파일 전 오류를 감지 기능 등을 제공합니다.*)
+
+contract에 솔리디티언어로 된 파일을 만들어 준다. ( Demo )
+
+솔리디티문장이 잘 돌아가는지 확인하기위해서 네트워크가 필요하다. (port 번호 항상 확인)
+( ganache - 개발용 네트워크 ) : 구글창에 ganache eth 하면 다운받을수있다.
+혹시나 윈도우 사용시 명령어 (설치 npm install -g ganache-cli ) , (실행 ganache-cli -u 0 )
+
+이제 배포를 해서 잘 돌아가는지 확인을 해야하는데 배포를 하려면 migrations에 자바스크립트 파일을 만들어 줘야한다!!(2_deploy_hello 이런식 꼭 이 형식을 맞추지는 않아도 되는거 같다. )
+
+migrations에 만든 js파일에는 기존 migrations에 있던 내용을 복붙해와서 contract 안에 만들어준 Demo를 가져와주면 된다.(스크립트 짜는 내용은 https://www.trufflesuite.com/docs/truffle/getting-started/running-migrations 가시면 상세하게 잘 나와있습니다 ) 드러갈땐 구글창에 truffle eth 치면 나온다.
+
+이제 배포가 잘 됐는지 터미널을 이용해서 truffle migrate 를 해주면 잘 돌아가는지 알수있다.!!
+(한번에 되면 너무 좋지만 혹시 에러가 떴을 경우 구글링을 통해 해결해보기..)
+가장 많이 나오는 오류가 ( 1. networks 안에 꼬리표 확인 / 2. contract 이름 확인 )
+1. network 확인
+
+
+2. 가져올 contract 가 맞는지 확인
+
+
 SmartContract 생성 및 배포 함수 테스트!
 
 목차 {1.생성, 2.배포, 3.테스트}
