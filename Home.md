@@ -18,7 +18,7 @@ truffle 이용한 solidty개발 시작
      터미널에서 mkdir 폴더이름 -> ex) mkdir smartcontract
      폴더로 이동 -> cd smartcontract
 
- (2) 트러플 초기화 truffle init 
+ (2) 트러플 초기화 truffle init -> 커트랙트 개발에 필요한 truffle 초기화 및 sol소스 코드작성
  (3) npm init
  (4) npm install -E openzeppelin-solidity
      openzeppelin-solidity 라이브러리가 설치완료
@@ -80,5 +80,6 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
   즉 바이트코드와 ABI는 계약을 배포하기 위해서 가장중요한 2가지요소
 
 
-
+3. 함수테스트
+   (remix.ethereum.org)
 
