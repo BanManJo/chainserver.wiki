@@ -1,0 +1,82 @@
+SmartContract 생성 및 배포 함수 테스트!
+
+목차 {1.생성, 2.배포, 3.테스트}
+
+truffle 이용한 solidty개발 시작
+![](https://www.notion.so/f791ea6bcd0549aaa2a4e7b16c0487e2#517e3ddef64c413fb8c4ac76eb9626ef)
+필요한것 : node.js / npm 
+          npm install -g truffle / granche-cli -> https://truffleframework.com/ganache
+
+
+1. 생성  openzeppelin-solidity 라이브러리 만들기
+   openzeppelin라이브러리는 기본적이고 많이 사용되는 smartcontract코드를 모아놓은 라이브러리입니다.
+
+ (1) 스마트 컨트랙트 만들 폴더를 생산
+     터미널에서 mkdir 폴더이름 -> ex) mkdir smartcontract
+     폴더로 이동 -> cd smartcontract
+
+ (2) 트러플 초기화 truffle init 
+ (3) npm init
+ (4) npm install -E openzeppelin-solidity
+     openzeppelin-solidity 라이브러리가 설치완료
+
+
+ smartcontract폴더안에 (contracts / migrations / node_modules / test / truffle-config.js) 생성됨
+ - contracts : 실제 우리가 solidity언어로 스마트컨트랙트를 작성하는 공간
+ - mgrations : contracts 폴더에서 작업한 코드를 블록체인에 deploy하기 위한 코드
+ - node_modules : 스마트컨트랙트 개발에 필요한 라이브러리
+ - test : 테스트를 위한 폴더
+ - truffle-config.js 통신을 위한 설정부분
+
+  (5) 통신을위해서 truffle-config.js 소스코드 수정
+
+      development: { host: "127.0.0.1", // Localhost (default: none) port: 7545,  network_id: "*",  },
+
+  (6)가네쉬 연결
+  granche-cli -> https://truffleframework.com/ganache
+  가네쉬를 켜주고 포트번호를 확인후 맞춰준다 가네쉬 포트번호는 127.0.0.1 7545 이다. truffle-config.js 소스코에서 맞춤
+
+  (7)스마트컨트랙트 작성
+     Demo.sol 파일에 작성 
+     contract Demo {  // contract 이름을 Demo로 지정 - 파일명과 같게해주자
+  string public constant name = "DEMO token"; 
+  // 토큰의 이름은 TEST token
+  string public constant symbol = "DEMO"; 
+  // DEMO라는 이름을 사용
+  uint public constant decimals = 18; 
+  // 소수점 18자리까지 사용하겠음
+  uint public constant INITIAL_SUPPLY = 1000 * 10 ** decimals; 
+  // 초기 발행량은 1000.000000000000000000 (소수점 18자리까지사용)
+  string constant test = "You can not see this"; 
+  // public 표시가 없는 경우 해당 문구 볼 수 없음.
+  }
+
+  - 변수 선언시 public를 하지 않으면 외부에서 해당 변수를 찾을 수 없음
+  - constant : 변하지 않는 변수 선언
+  - public : 누구나 확인 할 수 있는 변수 선언
+  - string : 문자열
+  - uint : unsigned integer (부호(+,-) 없는 정수- 양수 범위를 2배로 늘리게 됨, 즉 이진수와 같은 십진수가 됨)
+
+2.배포 (코드작성)
+migrations 폴더에 2_deploy_demo.js 파일을 생성 
+
+ const DemoToken = artifacts.require("./Demo");
+ module.exports = function(deployer){ deployer.deploy(DemoToken); };
+
+  배포하기
+  truffle migrate 명령어 실행
+  배포완료 (build 폴더안에 json파일이 생성된걸 확인할 수 있음)
+  이 코드파일에서 "abi": 라고 되어 있는 부분이 있음
+  ABI는 애플리케이션 바이너리 인터페이스(Application Binary Interface)라고 부름
+  모든 외부, 공개 함수의 선언 및 파라미터, 반환유형으로 구성된 인터페이스
+  ABI에서 계약을 정의하고, 계약함수를 호출하고자 하는 호출자는 ABI를 사용할 수 있음
+
+  "deployedBytecode" 부분 - 계약을 배포하기 위해서 이 바이트코드가 필요
+
+  계약의 배포를 위해서 바이트코드가 필요, 계약의 함수를 호출하기 위해서 ABI가 필요
+  계약을 배포하는 것 자체가 블록체인에서는 거래이기 때문에 계약을 배포했다는 건 거래가 생성된것
+  즉 바이트코드와 ABI는 계약을 배포하기 위해서 가장 중요한 2가지 요소
+
+
+
+
