@@ -81,6 +81,8 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
   배포하기
   truffle migrate 명령어 실행
   배포완료 (build 폴더안에 json파일이 생성된걸 확인할 수 있음)
+![KakaoTalk_20210902_103107943](https://user-images.githubusercontent.com/85269880/131767484-9f7747d0-a6d9-4458-8da6-cbb9b9174dca.png)
+
   이 코드파일에서 "abi": 라고 되어 있는 부분이 있음
   ABI는 애플리케이션 바이너리 인터페이스(Application Binary Interface)라고 부름
   모든 외부, 공개 함수의 선언 및 파라미터, 반환유형으로 구성된 인터페이스
