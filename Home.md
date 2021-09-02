@@ -80,6 +80,8 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
 
   배포하기
   truffle migrate 명령어 실행
+![KakaoTalk_20210902_103105489](https://user-images.githubusercontent.com/85269880/131767516-7c5c62c0-60b7-4a18-8f35-1e64bc03e6b1.png)
+
   배포완료 (build 폴더안에 json파일이 생성된걸 확인할 수 있음)
 ![KakaoTalk_20210902_103107943](https://user-images.githubusercontent.com/85269880/131767484-9f7747d0-a6d9-4458-8da6-cbb9b9174dca.png)
 
