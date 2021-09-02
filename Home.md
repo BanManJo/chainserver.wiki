@@ -102,7 +102,15 @@ migrations 폴더에 2_deploy_demo.js 파일을 생성
    (remix.ethereum.org)
 ![KakaoTalk_20210902_104349522](https://user-images.githubusercontent.com/85269880/131768024-f36dd811-8a89-48ce-9b05-842973bbb059.png)
 
+ sol파일을 만들어 소스코드를 입력하고 컴파일을 하여 에러가있는지 확인하고 컴파일을 완료한다.
 
 ![KakaoTalk_20210902_104349637](https://user-images.githubusercontent.com/85269880/131768085-ea4a158e-b12d-4f00-a303-282140cd2561.png)
 
+ ENVIRONMENT 왼쪽위에서 설정 > Web3 Provider 누르면 포트번호를 입력 가네쉬와 맞춰준다.
+
 ![KakaoTalk_20210902_104349760](https://user-images.githubusercontent.com/85269880/131768119-87d32d69-d7dd-450b-9501-14a6fd120f10.png)
+
+Deploy를 눌러 트랜잭션을 생성 52번째 블록과 0x13d0a4337alc90e3d818ea93e0963fb0fc6aba2e15ce9503 트랜잭션을 확인
+![KakaoTalk_20210902_104349882](https://user-images.githubusercontent.com/85269880/131768157-cde8c278-ed42-4265-b6f0-aaac198d81c7.png)
+
+가네쉬에서 52번째 블록과 같은 트랜잭션을 확인할수있다.
