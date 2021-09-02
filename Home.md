@@ -23,6 +23,7 @@ truffle 이용한 solidty개발 시작
  (4) npm install -E openzeppelin-solidity
      openzeppelin-solidity 라이브러리가 설치완료
 
+![KakaoTalk_20210902_103104917](https://user-images.githubusercontent.com/85269880/131767337-22fbb831-ba9d-45b9-a21c-ca6874571c4c.png)
 
  smartcontract폴더안에 (contracts / migrations / node_modules / test / truffle-config.js) 생성됨
  - contracts : 실제 우리가 solidity언어로 스마트컨트랙트를 작성하는 공간
