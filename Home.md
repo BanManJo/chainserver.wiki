@@ -3,7 +3,10 @@ SmartContract 생성 및 배포 함수 테스트!
 목차 {1.생성, 2.배포, 3.테스트}
 
 truffle 이용한 solidty개발 시작
-![](https://www.notion.so/f791ea6bcd0549aaa2a4e7b16c0487e2#517e3ddef64c413fb8c4ac76eb9626ef)
+
+![캡처](https://user-images.githubusercontent.com/85269880/131765451-929e83eb-1578-446d-9cbe-b05a63be0506.PNG)
+
+
 필요한것 : node.js / npm 
           npm install -g truffle / granche-cli -> https://truffleframework.com/ganache
 
