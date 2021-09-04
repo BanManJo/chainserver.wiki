@@ -10,6 +10,7 @@ https://www.trufflesuite.com/ganache
 ```
 
 ### 설정 확인
+* truffle-config.js
 ```jsx
   networks: {
     development: {
@@ -18,4 +19,19 @@ https://www.trufflesuite.com/ganache
      network_id: "*",       // Any network (default: none)
     },
  }
+```
+
+### 배포
+```
+truffle migrate --compile-all --reset --network development
+```
+
+### 리셋
+```
+truffle migrate –reset
+```
+
+### 콘솔실행
+```
+truffle console --network development
 ```
