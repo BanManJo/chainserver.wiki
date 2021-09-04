@@ -112,5 +112,5 @@ truffle console --network development
 ### 스마트컨트랙트 실행
 ```
 $console) Demo.deployed().then(function(instance) { app = instance ;})
-$console) app.registerDeed({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
+$console) app.testing({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
 ```
