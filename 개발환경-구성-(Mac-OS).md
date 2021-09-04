@@ -35,3 +35,8 @@ truffle migrate –reset
 ```
 truffle console --network development
 ```
+
+### 스마트컨트랙트 실행
+```
+
+```
