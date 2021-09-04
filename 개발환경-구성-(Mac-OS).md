@@ -128,8 +128,12 @@ truffle console --network development
 ```
 
 ### 스마트컨트랙트 실행
+* 트랜잭션 정보
 ```
-$console) Demo.deployed().then(function(instance) {return instance.testing.call()})
 $console) Demo.deployed().then(function(instance) { app = instance ;})
 $console) app.testing({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
+```
+* 스마트컨트랙트 리턴 정보
+```
+$console) Demo.deployed().then(function(instance) {return instance.testing.call()})
 ```
