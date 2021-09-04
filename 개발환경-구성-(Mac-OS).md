@@ -99,7 +99,7 @@ Summary
 > Final cost:          0.00743024 ETH
 ```
 
-### 리셋 (스마트컨트랙 로직 변경시)
+### 리셋
 ```
 truffle migrate –reset
 ```
