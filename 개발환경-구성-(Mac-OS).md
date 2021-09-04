@@ -133,7 +133,7 @@ truffle console --network development
 $console) Demo.deployed().then(function(instance) { app = instance ;})
 $console) app.testing({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
 ```
-** 결과
+* 결과
 ```
 { tx:
    '0x0d6e5d31587f31a0ac939739777ce8a69ae1f193e847ea7872fb87d9ad58576a',
@@ -161,7 +161,7 @@ $console) app.testing({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
 ```
 $console) Demo.deployed().then(function(instance) {return instance.testing.call()})
 ```
-** 결과
+* 결과
 ```
 truffle(development)> Demo.deployed().then(function(instance) {return instance.testing.call()})
 'hello world'
