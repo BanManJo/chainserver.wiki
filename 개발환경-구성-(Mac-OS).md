@@ -99,9 +99,27 @@ Summary
 > Final cost:          0.00743024 ETH
 ```
 
-### 리셋
+### 리셋 (스마트컨트랙 로직 변경시)
 ```
 truffle migrate –reset
+```
+
+### 리셋 예시
+```
+Compiling your contracts...
+===========================
+> Compiling ./contracts/Demo.sol
+> Compilation warnings encountered:
+
+    /Users/simon/github/chainserver/contracts/Demo.sol:13:3: Warning: Function state mutability can be restricted to pure
+  function testing() public returns (string memory) {
+  ^ (Relevant source part starts here and spans across multiple lines).
+
+> Artifacts written to /Users/simon/github/chainserver/build/contracts
+> Compiled successfully using:
+   - solc: 0.5.16+commit.9c3226ce.Emscripten.clang
+
+Network up to date.
 ```
 
 ### 콘솔실행
