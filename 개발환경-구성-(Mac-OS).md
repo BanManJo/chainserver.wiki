@@ -132,6 +132,7 @@ truffle console --network development
 ```
 $console) Demo.deployed().then(function(instance) { app = instance ;})
 $console) app.testing({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
+
 0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA : Ganache 실행 후 이 부분을 본인의 Ganache Address로 변경.
 ```
 * 결과
