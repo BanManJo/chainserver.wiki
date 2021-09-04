@@ -26,6 +26,79 @@ https://www.trufflesuite.com/ganache
 truffle migrate --compile-all --reset --network development
 ```
 
+#### 배포결과 예시
+```
+Compiling your contracts...
+===========================
+> Compiling ./contracts/Demo.sol
+> Compiling ./contracts/Migrations.sol
+> Artifacts written to /Users/simon/github/chainserver/build/contracts
+> Compiled successfully using:
+   - solc: 0.5.16+commit.9c3226ce.Emscripten.clang
+
+
+
+Starting migrations...
+======================
+> Network name:    'development'
+> Network id:      5777
+> Block gas limit: 6721975 (0x6691b7)
+
+
+1_initial_migration.js
+======================
+
+   Deploying 'Migrations'
+   ----------------------
+   > transaction hash:    0x120d1bc29a3e69b9d7f6c8ed8751e3def11e9d9aafdbbc7cc70bcf7d92af01a6
+   > Blocks: 0            Seconds: 0
+   > contract address:    0xccfC6DF05f5474D114AE2d0FFC987C9A3d537280
+   > block number:        1
+   > block timestamp:     1630734811
+   > account:             0xAc3077Fe98142b42FcDA14f5aD2562Bfd701B37E
+   > balance:             99.99616114
+   > gas used:            191943 (0x2edc7)
+   > gas price:           20 gwei
+   > value sent:          0 ETH
+   > total cost:          0.00383886 ETH
+
+
+   > Saving migration to chain.
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:          0.00383886 ETH
+
+
+2_deploy_demo.js
+================
+
+   Deploying 'Demo'
+   ----------------
+   > transaction hash:    0x77a0ce276cbcf0ed34cc39d1b90385da0a352fb2bd981d662905e4c518f37a72
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x7Ba96Ff424F25Be69B8B2Ca31718Ec3930Db2EaE
+   > block number:        3
+   > block timestamp:     1630734811
+   > account:             0xAc3077Fe98142b42FcDA14f5aD2562Bfd701B37E
+   > balance:             99.991723
+   > gas used:            179569 (0x2bd71)
+   > gas price:           20 gwei
+   > value sent:          0 ETH
+   > total cost:          0.00359138 ETH
+
+
+   > Saving migration to chain.
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:          0.00359138 ETH
+
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.00743024 ETH
+```
+
 ### 리셋
 ```
 truffle migrate –reset
@@ -38,5 +111,6 @@ truffle console --network development
 
 ### 스마트컨트랙트 실행
 ```
-
+$console) Demo.deployed().then(function(instance) { app = instance ;})
+$console) app.registerDeed({from: "0x9cA50CAd5137992ea840Ef74A26cDc4a9Ea943DA"})
 ```
