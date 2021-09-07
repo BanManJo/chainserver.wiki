@@ -1,5 +1,5 @@
-# # # 구조체 선언
-'''
+`구조체 선언`
+'''1. 
     struct userInformation {
     string userId;
     uint userAccount; 
