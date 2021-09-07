@@ -4,12 +4,13 @@
     uint userAccount; 
   }
 
+
     struct ownerInformation {
     uint256 price;
     string chickenName;
   }
 
-'''
+
 
 '''
 userInformation , ownerInformation  배열 생성
