@@ -1,4 +1,4 @@
-# 구조체 선언
+# # # 구조체 선언
 '''
     struct userInformation {
     string userId;
@@ -11,7 +11,7 @@
 '''
 
 '''
-## userInformation , ownerInformation  배열 생성
+userInformation , ownerInformation  배열 생성
 
 userInformation[] public userInformations;  ,  ownerInformation[] public ownerInformations; 
 '''
