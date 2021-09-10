@@ -6,4 +6,4 @@
 * 위 내용은 v5 버전에서 적용된 변화와 중요한 접점이 있다.
 
 ### Solidity v0.5.0 Breaking Changes
-> "Explicit data location for all variables of struct, array or mapping types is now mandatory.  This is also applied to function parameters and return variables."
+> "Explicit data location for all variables of struct, array or mapping types is now mandatory. \\This is also applied to function parameters and return variables."
