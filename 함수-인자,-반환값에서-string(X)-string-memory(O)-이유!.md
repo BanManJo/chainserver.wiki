@@ -11,3 +11,5 @@
 > This is also applied to function parameters and return variables."
 * 즉, struct, array, mapping type 의 모든 변수는 **함수 인자와 반환값에 data Location(= memory OR storage)을 명시**해야 한다!
 * string은 Array이므로, 함수 인자와 반환값에 memory 혹은 storage를 명시해야 하는 것이다.
+### 구글링 - stackoverflow
+[TypeError: Data location must be "memory" for parameter in function, but none was given](https://stackoverflow.com/questions/53460851/typeerror-data-location-must-be-memory-for-parameter-in-function-but-none-wa/53462310)
