@@ -70,3 +70,14 @@ https://dlt-repo.net/storage-vs-memory-vs-stack-in-solidity-ethereum/
 
 2. EVM 3가지 영역, 4가지 기본 조건
 https://stackoverflow.com/questions/33839154/in-ethereum-solidity-what-is-the-purpose-of-the-memory-keyword
+
+기본 자료형이 아닌 것은 저장소를 명시해 주어야하는데string을 사용하는 부분에 memory타입으로 명시한다.
+
+기본형
+uint/int ; uint, int는 뒤에 256이 생략되어 있다. (u는 unsigned 의미)
+uint8~uint256 ; 여기서 숫자는 비트수를 의미. 1바이트부터 32바이트까지 있다.
+bool : true or false
+byte : uint8과 같다고 생각하면 된다.
+address : 20바이트 주소값
+address payable : address타입인데 멤버함수가 있다. transfer, send.
+address payable x = address(uint160(to));
