@@ -62,3 +62,11 @@ Tip !
 EVM Stack — 256비트 크기의 1024개의 스택으로 이루어져 있다
 EVM Memory — 함수를 호출하거나 메모리 연산을 수행할 때 임시로 사용된다. 이더리움에서 메시지 호출이 발생할 때마다, 깨끗하게 초기화된 메모리 영역이 컨트랙트에 제공된다.
 EVM Call Data — 트랜잭션을 요청했을때, 전송되는 데이터 들이 기록된다.
+
+
+
+1. Stroage 랑 memory 가스 비용
+https://dlt-repo.net/storage-vs-memory-vs-stack-in-solidity-ethereum/
+
+2. EVM 3가지 영역, 4가지 기본 조건
+https://stackoverflow.com/questions/33839154/in-ethereum-solidity-what-is-the-purpose-of-the-memory-keyword
